@@ -1,0 +1,34 @@
+==================================================
+QUEST 2: WHO'S BEHIND THE CONTROLLER?
+==================================================
+
+Name: Jaynil Baman
+GitHub: bamanjaynil
+Favourite Game: Hollow Knight
+Have I tried making a game before? I've built small prototypes and C++/raylib experiments, and I'm excited to dive deeper into game feel and engine tooling.
+What I'm most excited to learn: How hitstop, camera shake, audio cues, and tight input buffering work together to make combat and movement feel responsive.
+Fun Fact: I enjoy writing custom CLI tools and shaders from scratch just to see how things work under the hood.
+
+==================================================
+QUEST 1: THE SECRET SAUCE — HOLLOW KNIGHT
+==================================================
+
+1. Nail Hitstop & Knockback Recoil (Instant Feedback)
+- What happens: Every time the Knight strikes an enemy with the Nail, the game freezes for a few frames (hitstop), flashes the target white, spawns crisp slash-impact particles, and nudges the Knight slightly backward.
+- Why it feels satisfying: That brief freeze-frame gives every single swing physical weight and makes pogo-jumping off spikes and bosses feel tactile and predictable.
+
+2. Dash Burst & Shadow Cloak Particles (Movement Matters)
+- What happens: Pressing dash triggers an instant horizontal burst with a subtle cape trail, wind particles, and a sharp whoosh sound effect, with zero sluggish startup delay.
+- Why it feels satisfying: Immediate response on button press makes platforming and boss dodging feel razor-sharp and completely under the player's control.
+
+3. Soul Meter Fill & Focus Heal Glow (Little Rewards)
+- What happens: Hitting enemies visibly sends glowing white Soul wisps into the top-left vessel, and holding Focus surrounds the Knight in swirling particles before a bright flash and chime restore a mask.
+- Why it feels satisfying: Risky aggression in combat directly feeds survival, and the audio-visual buildup makes every mid-fight heal feel earned.
+
+4. Boss Stagger Slowdown & Music Ducking (Visual Magic + Sound Goodies)
+- What happens: Dealing enough hits to stagger a boss triggers a dramatic impact sound, brief screen shake, and a visible slump animation while the boss pauses to catch its breath.
+- Why it feels satisfying: It acts as a clear milestone mid-fight, giving the player a rewarding breather and a clear window to heal or counterattack.
+
+5. Geo Clink & Magnet Pickup (Collectibles)
+- What happens: Defeated enemies burst into metallic Geo coins that bounce off floors and walls with clinking chimes before snapping toward the Knight when Gathering Swarm is equipped.
+- Why it feels satisfying: The physics bounce and pitch-varied clinks turn every enemy defeat into a miniature shower of tactile rewards.
